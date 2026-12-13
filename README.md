@@ -29,9 +29,9 @@ Outside of work, I spend a lot of my free time exploring new tech, tinkering wit
 
 ## Tech I reach for
 
-**Languages:** Python · Go · JavaScript · SQL
-**Cloud & infrastructure:** AWS · GCP · Azure · Docker
-**Data & security:** ETL · Splunk · Wiz · ArangoDB · Git
+- **Languages:** Python · Go · JavaScript · SQL
+- **Cloud & infrastructure:** AWS · GCP · Azure · Docker
+- **Data & security:** ETL · Splunk · Wiz · ArangoDB · Git
 
 ## Find me
 
